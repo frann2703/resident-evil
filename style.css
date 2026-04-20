@@ -1,0 +1,315 @@
+@font-face {
+    font-family: 'Compacta';
+    src: url('Compacta MT W01 Bold/Compacta MT W01 Bold.ttf') format('truetype');
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    background-image: url('residentevil2.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.titulo {
+    font-family: 'Compacta', sans-serif;
+    color: #000000;
+    font-size: 5em;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 10px auto;
+    display: inline-block;
+    background: linear-gradient(to bottom, #2b0000, #7a0000, #c20303);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+
+
+.caja {
+    width: 150px;
+    height: 130px;
+    border: 2px solid #000000;
+    padding: 20px;
+    margin: 20px auto;
+    background-color: transparent;
+    border-radius: 20px;
+    display: block;
+    color: #ffffff;    
+    font-size: 1.2em;
+}
+
+.caja2 {
+    width: 1000px;
+    height: 300px;
+    border: 2px solid #000000;
+    padding: 20px;
+    margin: 20px auto;
+    background-color: rgb(206, 205, 205);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: #000000;
+    text-align: center;
+}
+
+.caja2 img {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+
+}
+
+.caja2 {
+    margin: center;
+    text-align: center;
+    background-image: url('residentevilrequiem.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;  
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+  width: 300px;
+  height: 650px;
+  background: #111;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 350px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  flex-grow: 1;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.title1 {
+    font-family: 'Compacta', sans-serif;
+    color: #ffffff;
+    font-size: 2.5em;
+    text-align: center;
+    margin: 30px auto;
+}
+.title4 {
+    font-family: 'Compacta', sans-serif;
+    color: #ffffff;
+    font-size: 2.5em;
+    text-align: center;
+    margin: 30px auto;
+}
+.card {
+  width: 250px;
+  background: #111;
+  color: #ffffff;
+  padding: 8px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+.card a {         
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px;
+  background: red;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.contenedor-requiem {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 8px;  
+  margin: 1px;
+}
+
+.historia-box {
+  max-width: 900px;
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 3px solid #dc143c;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 30px auto;
+  color: #c94d4d;
+  text-align: justify;
+  line-height: 1.8;
+  font-size: 1em;
+  box-shadow: 0 0 20px rgba(220, 20, 60, 0.5);
+}
+
+.historia-box p {
+  margin: 15px 0;
+}
+
+.contenedor-personajes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-personaje {
+  width: 250px;
+  background: #111;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.card-personaje img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card-personaje h3 {
+  margin: 10px 0;
+  font-size: 1.2em;
+}
+
+.card-personaje p {
+  font-size: 14px;
+  flex-grow: 1;
+  line-height: 1.4;
+}
+
+.card {
+  background: #111;
+  border-radius: 15px;
+  padding: 15px;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.08); 
+  box-shadow: 0 0 20px red; 
+}
+
+.card, .card-personaje {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover, .card-personaje:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px red;
+}
+
+.title2 {
+    font-family: 'Compacta', sans-serif;
+    color: #ffffff;
+    font-size: 3em;
+    text-align: center;
+    margin: 30px auto;
+    background: linear-gradient(to top, #1a1a1a, #707070, #fffdfd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.title3 {
+    font-family: 'Compacta', sans-serif;
+    color: #ffffff;
+    font-size: 3em;
+    text-align: center;
+    margin: 30px auto;
+    background: linear-gradient(to top, #1a1a1a, #707070, #fffdfd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.title4 {
+    font-family: 'Compacta', sans-serif;
+    color: #ffffff;
+    font-size: 2.5em;
+     background: linear-gradient(to top, #1a1a1a, #707070, #fffdfd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
